@@ -14,11 +14,11 @@ root.wm_iconphoto(False,photo)
 def green_btn():
     print('I am Manjunath')
 def orange_btn():
-    print('I want to become a devops eng')
+    print('I want to become a devops engineer')
 def purple_btn():
     print('I am a beginner')
 def yellow_btn():
-    print('I will become succeeded in my life fs!!')
+    print('I will upskill myself')
 
 
 
